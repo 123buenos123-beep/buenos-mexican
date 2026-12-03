@@ -3,6 +3,7 @@
 import { useState, useMemo, useEffect, useRef } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { supabase } from '@/lib/supabase';
+import { trackEvent } from '@/components/GoogleTagManager';
 import WheelPicker from './WheelPicker';
 import { User, Users, Mail, Phone, CalendarDays, CheckCircle } from 'lucide-react';
 
@@ -314,6 +315,7 @@ export default function Booking() {
 
       setSuggestedSlots([]);
       setStatus('success');
+      trackEvent('booking_complete', { party_size: effectivePartySize });
       // Reset Turnstile for potential future bookings
       setTurnstileToken('');
       if (window.turnstile) {

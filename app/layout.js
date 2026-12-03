@@ -2,6 +2,7 @@ import './globals.css';
 import DynamicBackground from '@/components/DynamicBackground';
 import ClientEffects from '@/components/ClientEffects';
 import MotionProvider from '@/components/MotionProvider';
+import GoogleTagManager from '@/components/GoogleTagManager';
 import { Alfa_Slab_One, Bree_Serif, Montserrat } from 'next/font/google';
 
 const alfaSlabOne = Alfa_Slab_One({ 
@@ -94,21 +95,8 @@ export default function RootLayout({ children }) {
 
   return (
     <html lang="en" suppressHydrationWarning className={`${alfaSlabOne.variable} ${breeSerif.variable} ${montserrat.variable}`}>
-      <head>
-        {/* Google tag */}
-        <script
-          async
-          src="https://www.googletagmanager.com/gtm.js?id=GTM-WDWZMZ2D"
-        />
-        <script
-          dangerouslySetInnerHTML={{
-            __html: `window.dataLayer = window.dataLayer || [];
-function gtag(){dataLayer.push(arguments);}
-gtag('js', new Date());`,
-          }}
-        />
-      </head>
       <body>
+        <GoogleTagManager />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}

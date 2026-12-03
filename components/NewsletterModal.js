@@ -3,6 +3,7 @@
 import { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { X, Mail, User, CheckCircle, AlertCircle, Sparkles } from 'lucide-react';
+import { trackEvent } from '@/components/GoogleTagManager';
 
 export default function NewsletterModal({ isOpen, onClose }) {
   const [formData, setFormData] = useState({ name: '', email: '' });
@@ -44,6 +45,7 @@ export default function NewsletterModal({ isOpen, onClose }) {
           ? "You're already subscribed!"
           : "Welcome to the Fiesta! You're subscribed.");
         setStatus('success');
+        if (data.status !== 'already') trackEvent('newsletter_signup');
       } else {
         setMsg(data.error || 'Something went wrong. Please try again later.');
         setStatus('error');
