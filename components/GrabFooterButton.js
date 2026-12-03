@@ -1,11 +1,13 @@
 'use client';
 
 import { motion } from 'framer-motion';
+import { trackEvent } from '@/components/GoogleTagManager';
 
 export default function GrabFooterButton() {
   return (
     <motion.a
       href="https://r.grab.com/o/Zn6bI3Ar"
+      onClick={() => trackEvent('grab_order_click', { button_location: 'footer' })}
       target="_blank"
       rel="noopener noreferrer"
       whileHover={{

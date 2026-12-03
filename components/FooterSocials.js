@@ -1,6 +1,7 @@
 'use client';
 
 import { motion } from 'framer-motion';
+import { trackEvent } from '@/components/GoogleTagManager';
 
 const socials = [
   {
@@ -47,6 +48,7 @@ export default function FooterSocials() {
         <motion.a
           key={s.label}
           href={s.href}
+          onClick={() => trackEvent('social_click', { social_network: s.label })}
           aria-label={s.label}
           target="_blank"
           rel="noopener noreferrer"

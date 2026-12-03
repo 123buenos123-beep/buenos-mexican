@@ -2,6 +2,7 @@
 
 import { motion, AnimatePresence, useScroll, useTransform, useMotionValue, useSpring } from 'framer-motion';
 import Image from 'next/image';
+import { trackEvent } from '@/components/GoogleTagManager';
 import { useRef, useState } from 'react';
 import { Sparkles, CalendarDays } from 'lucide-react';
 
@@ -208,7 +209,7 @@ export default function Hero() {
                 <Burst burst={grabBurst.burst} c1="rgba(0,255,127,0.9)" c2="rgba(255,255,255,0.9)" />
               </div>
               <TiltCard style={{ width: '100%' }}>
-                <a href="https://r.grab.com/o/Zn6bI3Ar" target="_blank" rel="noopener noreferrer" style={{ width: '100%', display: 'block' }}>
+                <a href="https://r.grab.com/o/Zn6bI3Ar" onClick={() => trackEvent('grab_order_click', { button_location: 'hero' })} target="_blank" rel="noopener noreferrer" style={{ width: '100%', display: 'block' }}>
                   <motion.button
                     whileHover={{ scale: 1.07, y: -6, boxShadow: '0 24px 55px rgba(0,177,79,0.75)', background: 'linear-gradient(135deg, #00C853 0%, #009624 100%)' }}
                     whileTap={{ scale: 0.92 }}

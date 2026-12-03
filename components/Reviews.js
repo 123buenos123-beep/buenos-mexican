@@ -1,6 +1,7 @@
 'use client';
 
 import { motion } from 'framer-motion';
+import { trackEvent } from '@/components/GoogleTagManager';
 
 // ============================================================
 // GOOGLE MAPS CONFIGURATION
@@ -210,6 +211,7 @@ export default function Reviews() {
         <div className="flex flex-col md:flex-row gap-4 justify-center items-center w-full" style={{ padding: '0 16px' }}>
           <motion.a
             href={GOOGLE_MAPS_CONFIG.writeReviewUrl}
+            onClick={() => trackEvent('review_click', { review_action: 'write' })}
             target="_blank"
             rel="noopener noreferrer"
             whileHover={{ scale: 1.04 }}
@@ -243,6 +245,7 @@ export default function Reviews() {
 
           <motion.a
             href={GOOGLE_MAPS_CONFIG.allReviewsUrl}
+            onClick={() => trackEvent('review_click', { review_action: 'read_all' })}
             target="_blank"
             rel="noopener noreferrer"
             whileHover={{ scale: 1.04 }}
