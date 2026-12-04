@@ -1,5 +1,5 @@
 export default function sitemap() {
-  const baseUrl = 'https://buenosmexicanrestaurant.com';
+  const baseUrl = 'https://www.buenosmexicanrestaurant.com';
   
   return [
     {

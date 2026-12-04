@@ -3,8 +3,8 @@ export default function robots() {
     rules: {
       userAgent: '*',
       allow: '/',
-      disallow: '/private/',
+      disallow: ['/admin', '/api/'],
     },
-    sitemap: 'https://buenosmexicanrestaurant.com/sitemap.xml',
+    sitemap: 'https://www.buenosmexicanrestaurant.com/sitemap.xml',
   }
 }

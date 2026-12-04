@@ -33,7 +33,7 @@ export const viewport = {
 export const metadata = {
   title: 'Buenos Mexican Restaurant | Best Mexican Food in Pattaya',
   description: 'The best Buenos Mexican Restaurant in Pattaya, serving authentic Mexican cuisine. Enjoy delicious tacos, burritos, and margaritas in the heart of Chon Buri.',
-  metadataBase: new URL('https://buenosmexicanrestaurant.com'),
+  metadataBase: new URL('https://www.buenosmexicanrestaurant.com'),
   alternates: {
     canonical: '/',
   },
@@ -44,7 +44,7 @@ export const metadata = {
   openGraph: {
     type: 'website',
     siteName: 'Buenos Mexican Cuisine',
-    url: 'https://buenosmexicanrestaurant.com',
+    url: 'https://www.buenosmexicanrestaurant.com',
     title: 'Buenos Mexican Restaurant | Best Mexican Food in Pattaya',
     description: 'The best Buenos Mexican Restaurant in Pattaya, serving authentic Mexican cuisine. Enjoy delicious tacos, burritos, and margaritas in the heart of Chon Buri.',
     locale: 'en_US',
@@ -70,7 +70,7 @@ export default function RootLayout({ children }) {
     '@context': 'https://schema.org',
     '@type': 'Restaurant',
     'name': 'Buenos Mexican Cuisine',
-    'image': 'https://buenosmexicanrestaurant.com/og-image.jpg',
+    'image': 'https://www.buenosmexicanrestaurant.com/og-image.jpg',
     'address': {
       '@type': 'PostalAddress',
       'streetAddress': 'Jomtien Complex, 413/9-10 Thappraya Rd',
@@ -79,7 +79,7 @@ export default function RootLayout({ children }) {
       'postalCode': '20150',
       'addressCountry': 'TH'
     },
-    'url': 'https://buenosmexicanrestaurant.com',
+    'url': 'https://www.buenosmexicanrestaurant.com',
     'telephone': '065 236 2316',
     'openingHoursSpecification': [
       {
@@ -89,7 +89,7 @@ export default function RootLayout({ children }) {
         'closes': '01:30'
       }
     ],
-    'menu': 'https://buenosmexicanrestaurant.com/menu',
+    'menu': 'https://www.buenosmexicanrestaurant.com/menu',
     'servesCuisine': 'Mexican'
   };
 

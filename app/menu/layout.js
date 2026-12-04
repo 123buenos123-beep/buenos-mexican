@@ -7,7 +7,7 @@ export const metadata = {
   openGraph: {
     type: 'website',
     siteName: 'Buenos Mexican Cuisine',
-    url: 'https://buenosmexicanrestaurant.com/menu',
+    url: 'https://www.buenosmexicanrestaurant.com/menu',
     title: 'Menu | Buenos Mexican Restaurant Pattaya',
     description: 'Explore the full menu of Buenos Mexican Restaurant in Pattaya — street tacos, burritos, and signature platillos.',
     locale: 'en_US',
